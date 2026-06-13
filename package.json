@@ -1,0 +1,19 @@
+{
+  "name": "finsight-ai-backend",
+  "version": "1.0.0",
+  "description": "Minimal proxy server for FinSight AI — keeps the Anthropic API key server-side",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
