@@ -1,0 +1,5 @@
+# Copy this file to .env and fill in your real key.
+# You can get an API key from OpenAI at https://platform.openai.com/account/api-keys
+
+GROQ_API_KEY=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
+PORT=3001
